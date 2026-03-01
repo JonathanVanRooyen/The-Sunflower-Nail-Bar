@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Sunflower Nailbar</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <nav>
+            <h1>The Sunflower Nailbar</h1>
+            <div>
+                <a href="#about">About</a>
+                <a href="#services">Services</a>
+                <a href="#gallery">Gallery</a>
+                <a href="#booking">Booking</a>
+            </div>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div>
+            <h2>Luxury Nails At Your Doorstep</h2>
+            <p>Mobile nail services designed for elegance and comfort.</p>
+            <button class="btn" onclick="scrollToBooking()">Book Appointment</button>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <h2>About Us</h2>
+        <p>The Sunflower Nailbar is a professional mobile nail salon bringing clean, elegant, and long‑lasting nail
+            designs directly to your home.</p>
+    </section>
+
+    <section id="services">
+        <h2>Services</h2>
+        <div class="services">
+            <div class="card">
+                <h3>Acrylic Nails</h3>
+                <p>From R170</p><button class="btn" onclick="openBooking('Acrylic Nails')">Book</button>
+            </div>
+            <div class="card">
+                <h3>Gel Nails</h3>
+                <p>From R190</p><button class="btn" onclick="openBooking('Gel Nails')">Book</button>
+            </div>
+            <div class="card">
+                <h3>Pedicure</h3>
+                <p>R50</p><button class="btn" onclick="openBooking('Pedicure')">Book</button>
+            </div>
+            <div class="card">
+                <h3>Soak Off & Cuticle Care</h3>
+                <p>R70</p><button class="btn" onclick="openBooking('Soak Off & Cuticle Care')">Book</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="gallery">
+        <h2>Gallery</h2>
+        <div class="gallery">
+            <img src="Gallery/Gallery 1.jpg" alt="Nails">
+            <img src="Gallery/Gallery 2.jpg" alt="Nails">
+            <img src="Gallery/Gallery 3.jpg" alt="Nails">
+            <img src="Gallery/Gallery 4.jpg" alt="Nails">
+            <img src="Gallery/Gallery 5.jpg" alt="Nails">
+            <img src="Gallery/Gallery 6.jpg" alt="Nails">
+            <img src="Gallery/Gallery 8.jpg" alt="Nails">
+        </div>
+    </section>
+
+    <section id="booking" class="booking-section">
+        <h2>Book Your Appointment</h2>
+        <div class="booking-container">
+            <div class="booking-info">
+                <h3>Select Your Service & Time</h3>
+                <p>Choose your preferred service, date and time. Your booking will be sent instantly via WhatsApp.</p>
+            </div>
+            <div class="booking-box">
+                <div class="input-group">
+                    <label>Your Name</label>
+                    <input type="text" id="name" placeholder="Enter your name" required>
+                </div>
+                <div class="input-group">
+                    <label>Phone Number</label>
+                    <input type="tel" id="phone" placeholder="Enter phone number" required>
+                </div>
+                <div class="input-group">
+                    <label>Service</label>
+                    <select id="service" onchange="updatePrice()">
+                        <option value="">Select Service</option>
+                        <option>Acrylic Nails</option>
+                        <option>Gel Nails</option>
+                        <option>Pedicure</option>
+                        <option>Soak Off & Cuticle Care</option>
+                    </select>
+                    <div class="price-preview" id="pricePreview">Price: —</div>
+                </div>
+                <div class="input-row">
+                    <div class="input-group">
+                        <label>Date</label>
+                        <input type="date" id="date">
+                    </div>
+                    <div class="input-group">
+                        <label>Time</label>
+                        <input type="time" id="time">
+                    </div>
+                </div>
+                <button class="btn booking-btn" onclick="sendBooking()">Confirm Booking</button>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 Raw-Evolution |  The Sunflower Nailbar | Mobile Nail Salon</p>
+    </footer>
+
+    <a class="whatsapp" href="#booking">Book</a>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
