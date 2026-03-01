@@ -56,7 +56,8 @@ Date: ${date}
 Time: ${time}`;
 
 const url=
-`https://wa.me/27694297958?text=${encodeURIComponent(message)}`;
+`https://wa.me/27729497501?text=${encodeURIComponent(message)}`;
 
 window.open(url,"_blank");
+
 }
